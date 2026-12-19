@@ -13,7 +13,7 @@ My interests lie along *development economics and data science*. I have also bee
 I am also writing my undergraduate thesis on evaluating the Proxy Means Test and alternative classifiers as poverty targeting tools, focusing on exclusion and inclusion errors and their geographic distribution.
 
 ### **Where I've been involved**
-* <sup>1</sup>Philippine Institute for Development Studies, <sup>2</sup>Philippine Data Innovation for Governance, Inclusion, Transparency, and Sustainability, <sup>1</sup>UP Center for Integrative and Development Studies – Data Science for Public Policy Program, <sup>3</sup>Eskwelabs, <sup>4</sup>UP Data Science Society, <sup>4</sup>UPLB Data Science Guild, <sup>4</sup>Ekonsepto
+* <sup>1</sup>Philippine Institute for Development Studies, <sup>2</sup>Philippine Data Innovation for Governance, Inclusion, Transparency, and Sustainability, <sup>1</sup>UP Center for Integrative and Development Studies-Data Science for Public Policy Program, <sup>3</sup>Eskwelabs, <sup>4</sup>UP Data Science Society, <sup>4</sup>UPLB Data Science Guild, <sup>4</sup>Ekonsepto
 * Won **1st place at BPI DataWave 2025** with teammates from UPLB Data Science Guild
 * Held **leadership positions** in **UPLB Data Science Guild and Ekonsepto** with several projects involving technical DS training and literacy programs, Public Survey analysis, research and manuscript writing.
 
